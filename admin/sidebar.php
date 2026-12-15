@@ -4358,3 +4358,4 @@ window.addEventListener('click', function(e) {
 
 <?php require_once __DIR__ . '/shop_owner_tutorial_modal.php'; ?>
 <?php require_once __DIR__ . '/../includes/popup_alert.php'; ?>
+<?php require_once __DIR__ . '/../includes/christmas_theme.php'; ?>
