@@ -2540,8 +2540,9 @@ document.addEventListener('pointerdown', function(e) {
 })();
 </script>
 
-<body class="<?php echo $is_market_home_header ? 'market-body' : 'site-body'; ?><?php echo $is_initial_dark ? ' dark-mode' : ''; ?>">
+<body class="<?php echo $is_market_home_header ? 'market-body' : 'site-body'; ?><?php echo $is_initial_dark ? ' dark-mode' : ''; ?> christmas-theme">
 <script>(function(){if(document.documentElement.classList.contains('dark-mode')&&document.body){document.body.classList.add('dark-mode');}})();</script>
+<?php require_once __DIR__ . '/christmas_theme.php'; ?>
 <?php if ($is_market_home_header): ?>
 <header class="site-header market-main-header">
     <div class="market-header-top <?php echo in_array($current_page, ['index', 'home', 'pickup'], true) ? 'has-address-bar' : 'no-address-bar'; ?>">

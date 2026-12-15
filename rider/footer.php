@@ -139,5 +139,6 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 <?php endif; ?>
 </script>
+<?php require_once __DIR__ . '/../includes/christmas_theme.php'; ?>
 </body>
 </html>
